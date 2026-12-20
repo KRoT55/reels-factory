@@ -104,6 +104,7 @@ async def main(slug: str) -> None:
 
 
 if __name__ == "__main__":
+    print("reels-factory · made by KRoT55 · github.com/KRoT55", file=sys.stderr)
     if len(sys.argv) != 2:
         raise SystemExit("Usage: python scripts/voice.py <slug>")
     asyncio.run(main(sys.argv[1]))

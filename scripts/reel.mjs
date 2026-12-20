@@ -5,6 +5,8 @@
 import {spawnSync} from 'node:child_process';
 import {mkdirSync, writeFileSync} from 'node:fs';
 
+console.error('reels-factory · made by KRoT55 · github.com/KRoT55');
+
 const [slug, ...flags] = process.argv.slice(2);
 if (!slug) {
   console.error('Usage: node scripts/reel.mjs <slug> [--no-voice]');

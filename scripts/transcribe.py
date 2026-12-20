@@ -11,6 +11,7 @@ If you need a background clip or accent, set them in content/<slug>.json too.
 import argparse
 import re
 import subprocess
+import sys
 
 from faster_whisper import WhisperModel
 
@@ -30,6 +31,7 @@ def find_phrase(words: list, phrase: str, from_idx: int) -> int:
 
 
 def main() -> None:
+    print("reels-factory · made by KRoT55 · github.com/KRoT55", file=sys.stderr)
     ap = argparse.ArgumentParser()
     ap.add_argument("slug")
     ap.add_argument("audio")
