@@ -1,0 +1,16 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+8%",
+  "accent": "#7CFFB2",
+  "label": "@dmytro_aiia",
+  "background": null,
+  "segments": [
+    {"text": "I stopped editing my reels by hand.", "headline": "No more editing"},
+    {"text": "Now Claude writes the script, voices it, and puts every subtitle exactly on the word."},
+    {"text": "Here are three pieces that make it work.", "headline": "3 pieces"},
+    {"text": "One. Remotion. The video is just React code.", "headline": "01 Remotion"},
+    {"text": "Two. A neural voice with word timestamps.", "headline": "02 Voice + timings"},
+    {"text": "Three. One command to render.", "headline": "03 One command"},
+    {"text": "Comment FACTORY and I'll send you the template.", "headline": "Want it?"}
+  ]
+}

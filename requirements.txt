@@ -1,0 +1,3 @@
+edge-tts>=7.0
+# only for your own voice recording (scripts/transcribe.py):
+faster-whisper>=1.1

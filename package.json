@@ -1,0 +1,23 @@
+{
+  "name": "reels-factory",
+  "version": "1.0.0",
+  "description": "Faceless vertical reels: script -> TTS -> word captions -> Remotion render",
+  "scripts": {
+    "studio": "remotion studio",
+    "reel": "node scripts/reel.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.3.2",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@remotion/cli": "4.0.550",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "typescript": "^5.9.3"
+  },
+  "private": true
+}
